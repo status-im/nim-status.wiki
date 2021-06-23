@@ -24,7 +24,7 @@
     make LOG_LEVEL=TRACE RUN_AFTER_BUILD=false V=1 chat
     ```
 
-## Tail the logs to filter out libp2p
+## Tail the logs to filter out libp2p chatter
 
 `tail -F data/chat.log | grep --line-buffered -E -v 'behavior\.nim|gossipsub\.nim|libp2p|protobuf\.nim|scoring\.nim'`
 
@@ -34,7 +34,7 @@
 $ build/chat
 ```
 
-## Run chat for specific top
+## Run chat for specific topic
 
 ```bash
 $ build/chat --waku-content-topic:"/toy-chat/2/nim-status-client-test/proto"
