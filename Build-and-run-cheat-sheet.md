@@ -3,13 +3,13 @@
 1. Install rust
 
     ```bash
-    brew install rust
+    $ brew install rust
     ```
 
 2. Install GNU grep
 
     ```bash
-    brew install ggrep
+    $ brew install ggrep
     ```
 
 3. Alias `grep` to `ggrep`, in `.bash_profile`
@@ -21,12 +21,14 @@
 1. Build the chat example
 
     ```bash
-    make LOG_LEVEL=TRACE RUN_AFTER_BUILD=false V=1 chat
+    $ make LOG_LEVEL=TRACE RUN_AFTER_BUILD=false V=1 chat
     ```
 
 ## Tail the logs to filter out libp2p chatter
 
-`tail -F data/chat.log | grep --line-buffered -E -v 'behavior\.nim|gossipsub\.nim|libp2p|protobuf\.nim|scoring\.nim'`
+```bash
+$ tail -F data/chat.log | grep --line-buffered -E -v 'behavior\.nim|gossipsub\.nim|libp2p|protobuf\.nim|scoring\.nim'
+```
 
 ## Run chat
 
